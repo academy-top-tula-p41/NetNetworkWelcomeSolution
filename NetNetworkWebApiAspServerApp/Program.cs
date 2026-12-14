@@ -29,7 +29,7 @@ app.MapPost("/api/employees", (Employee employee) =>
 {
     employee.Id = ++globalId;
     employees.Add(employee);
-    return employees;
+    return Results.Json(employee);
 });
 
 app.MapPut("/api/employees", (Employee employeeClient) =>
